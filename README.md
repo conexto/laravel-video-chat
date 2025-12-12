@@ -58,18 +58,3 @@ The following are the available applications and the links to the article I've w
 3. **[Wossop](https://wossop.netlify.app/)**<br/>
    This is a messaging and video chat application with the WhatsApp web interface.<br/>
    The APIs are in this repository but the frontend sits elsewhere. I don't plan to blog about it.
-
-## Test Accounts for the Application
-1. Visit Demo url: https://laravel-video-call.herokuapp.com/login
-2. Login with these test accounts and test it <br/>
-    email:            password <br/>
-    foo@example.com:  DY6m7feJtbnx3ud<br/>
-    bar@example.com:  Me3tm5reQpWcn3Q<br/>
-
-
-# UI for one-on-one Video Call with WebRTC 
-### Incoming Call UI
-![Incoming Call](https://dev-to-uploads.s3.amazonaws.com/i/1qk47qwka8iz0m43tmdu.png)
-
-### Video Chat Session
-![Video Chat](https://dev-to-uploads.s3.amazonaws.com/i/80q8j4yxg6dp8xgb36ql.png)
